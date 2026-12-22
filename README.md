@@ -6,24 +6,24 @@
 
 <!-- theme:badges -->
 <p align="center">
-  <a href="https://dreamr-design.github.io/dreamr-web/websites/anther/preview"><img src="https://img.shields.io/badge/demo-live-2433c9" alt="demo: live"></a>
+  <a href="https://dreamrdesign.com/websites/anther/preview"><img src="https://img.shields.io/badge/demo-live-2433c9" alt="demo: live"></a>
   <a href="https://github.com/dreamr-design/anther-nuxt"><img src="https://img.shields.io/badge/format-Nuxt-2433c9" alt="format: Nuxt"></a>
   <img src="https://img.shields.io/badge/version-0.1.0-2433c9" alt="version: 0.1.0">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-free-2433c9" alt="license: free"></a>
-  <a href="https://dreamr-design.github.io/dreamr-web"><img src="https://img.shields.io/badge/more%20themes-Dreamr-2433c9" alt="more themes: Dreamr"></a>
+  <a href="https://dreamrdesign.com"><img src="https://img.shields.io/badge/more%20themes-Dreamr-2433c9" alt="more themes: Dreamr"></a>
 </p>
 <!-- /theme:badges -->
 
 Anther Flower Studio, a fictional five-person editorial flower studio in a former print works in Kensington, Philadelphia. It sells weekly and fortnightly subscriptions (the Posy, the Armful, the Statement, and the Studio plan for offices and events), weddings and events, and small workshops, all from fourteen farms within sixty miles. The site is dressed as the studio's weekly magazine, "Anther Weekly, No. 39".
 
-Live demo: https://dreamr-design.github.io/dreamr-web/websites/anther/preview
+Live demo: https://dreamrdesign.com/websites/anther/preview
 
 Source repo: https://github.com/dreamr-design/anther-nuxt
 
 <!-- theme:callout -->
 
 > [!NOTE]
-> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamr-design.github.io/dreamr-web/license).
+> This theme is free to use on any site, personal or commercial. The "Free theme by Dreamr" credit in the footer stays; to remove it, get a [credit-removal license](https://dreamrdesign.com/license).
 
 <!-- /theme:callout -->
 
@@ -63,7 +63,7 @@ To deploy, connect the repo to Netlify: the included `netlify.toml` runs that sa
 - `/contact/` Write to the studio: Anther Flower Studio
 - `/blog/` The journal: notes from Anther Flower Studio
 
-The pages show the email address support@dreamr.design: replace it with your own.
+The pages show the email address support@dreamrdesign.com: replace it with your own.
 
 ## Settings
 
@@ -94,4 +94,4 @@ The `free` license: use it on any site and keep the footer credit. See `LICENSE.
 
 ---
 
-A free theme by [Dreamr](https://dreamr-design.github.io/dreamr-web). More themes: https://dreamr-design.github.io/dreamr-web
+A free theme by [Dreamr](https://dreamrdesign.com). More themes: https://dreamrdesign.com

@@ -62,7 +62,7 @@ const site = useAppConfig();
             <div><dt>Studio</dt><dd>The old Keystone print works, 1140 Coral Street, Kensington, Philadelphia 19125. The green door on the loading dock.</dd></div>
             <div><dt>Hours</dt><dd>Tuesday to Saturday, 9am to 6pm. Sundays are workshops only.</dd></div>
             <div><dt>Telephone</dt><dd><a href="tel:+12155550139">(215) 555-0139</a>, answered at the bench</dd></div>
-            <div><dt>Email</dt><dd><a href="mailto:support@dreamr.design">support@dreamr.design</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:support@dreamrdesign.com">support@dreamrdesign.com</a></dd></div>
             <div><dt>Deliveries</dt><dd>Every Wednesday, 8am to 2pm, within twelve miles of the studio.</dd></div>
           </dl>
         </aside>
